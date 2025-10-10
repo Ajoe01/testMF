@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mecánica de Fluidos - UTB</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Mecánica de Fluidos Interactiva</h1>
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/register">Registro</a>
+            <a href="/login">Iniciar sesión</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Bienvenido a la plataforma académica</h2>
+        <p>Explora los ejercicios y simulaciones para fortalecer tus conocimientos.</p>
+    </main>
+
+    {% block content %}
+    <!-- Aquí Flask inyectará el contenido de register.html -->
+    {% endblock %}
+
+</body>
+</html>
