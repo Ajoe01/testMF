@@ -1,0 +1,101 @@
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Laboratorio Virtual · Mecánica de Fluidos</h1>
+    <nav class="pill-nav">
+      <a href="{{ url_for('index') }}">Inicio</a>
+      <a class="active" href="{{ url_for('problemas') }}">Preguntas</a>
+      <a href="#resultado">Resultados</a>
+      <a href="{{ url_for('logout') }}">Cerrar sesión</a>
+    </nav>
+  </div>
+</header>
+<body>
+<main class="lesson">
+  <h2>Cuestionario (responde todas y envía al final)</h2>
+
+  <form id="quiz-form" class="quiz">
+    <!-- ====== P1 ====== -->
+    <section class="q-card question" data-qid="q1" data-answer="c"
+      data-explain="Superficie en rotación: Δh=ω²R²/(2g). Sin derrame: h0+Δh/2 ≤ H ⇒ Δh ≤ 1.00 m. ω=√(2gΔh)/R → RPM≈22.38.">
+      <h3><span class="q-index">1.</span> Velocidad angular máxima sin derrame</h3>
+      <p class="q-statement">Recipiente cilíndrico H=2.49 m, R=1.89 m, agua a h₀=1.99 m. ¿Velocidad angular máxima (RPM) para no derramar?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" value="a"><span class="opt-letter"></span><span class="opt-text">18.0 RPM</span></label>
+        <label class="option"><input type="radio" name="q1" value="b"><span class="opt-letter"></span><span class="opt-text">20.1 RPM</span></label>
+        <label class="option"><input type="radio" name="q1" value="c"><span class="opt-letter"></span><span class="opt-text">22.4 RPM</span></label>
+        <label class="option"><input type="radio" name="q1" value="d"><span class="opt-letter"></span><span class="opt-text">25.0 RPM</span></label>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <!-- ====== P2 ====== -->
+    <section class="q-card question" data-qid="q2" data-answer="c"
+      data-explain="Tanque lleno a 20.1 RPM: Δh≈0.8066 m. Vderrame=πR²(Δh/2)≈4.526 m³=4526 L.">
+      <h3><span class="q-index">2.</span> Volumen derramado a 20.1 RPM</h3>
+      <p class="q-statement">Cilindro completamente lleno gira a 20.1 RPM. ¿Volumen derramado (L)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" value="a"><span class="opt-letter"></span><span class="opt-text">1500 L</span></label>
+        <label class="option"><input type="radio" name="q2" value="b"><span class="opt-letter"></span><span class="opt-text">3100 L</span></label>
+        <label class="option"><input type="radio" name="q2" value="c"><span class="opt-letter"></span><span class="opt-text">4526 L</span></label>
+        <label class="option"><input type="radio" name="q2" value="d"><span class="opt-letter"></span><span class="opt-text">8200 L</span></label>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <!-- ====== P3 ====== -->
+    <section class="q-card question" data-qid="q3" data-answer="c"
+      data-explain="Δh=(a/g)L≈5.52 m; el extremo alto supera H ⇒ derrame. p_max limitada por H: ρgH≈7.12×10⁴ Pa.">
+      <h3><span class="q-index">3.</span> Presión máxima en depósito rectangular acelerado</h3>
+      <p class="q-statement">L=12.06 m, W=9.11 m, H=7.26 m, h₀=5.54 m, a=4.49 m/s². ¿p<sub>máx</sub> (Pa)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q3" value="a"><span class="opt-letter"></span><span class="opt-text">5.5 × 10⁴ Pa</span></label>
+        <label class="option"><input type="radio" name="q3" value="b"><span class="opt-letter"></span><span class="opt-text">6.2 × 10⁴ Pa</span></label>
+        <label class="option"><input type="radio" name="q3" value="c"><span class="opt-letter"></span><span class="opt-text">7.12 × 10⁴ Pa</span></label>
+        <label class="option"><input type="radio" name="q3" value="d"><span class="opt-letter"></span><span class="opt-text">9.8 × 10⁴ Pa</span></label>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <!-- ====== P4 ====== -->
+    <section class="q-card question" data-qid="q4" data-answer="c"
+      data-explain="Con a=3 m/s² y L≈2 m: Δh≈0.612 m, h_frente≈1.806 m. F=ρ g w (h²/2) con w=2R ⇒ ≈3.20×10⁴ N.">
+      <h3><span class="q-index">4.</span> Fuerza sobre pared frontal</h3>
+      <p class="q-statement">Cilindro R=1 m, H=2 m, agua a 1.5 m, a=3 m/s². ¿Fuerza en la pared frontal?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q4" value="a"><span class="opt-letter"></span><span class="opt-text">18 kN</span></label>
+        <label class="option"><input type="radio" name="q4" value="b"><span class="opt-letter"></span><span class="opt-text">25 kN</span></label>
+        <label class="option"><input type="radio" name="q4" value="c"><span class="opt-letter"></span><span class="opt-text">32.0 kN</span></label>
+        <label class="option"><input type="radio" name="q4" value="d"><span class="opt-letter"></span><span class="opt-text">45 kN</span></label>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <!-- ====== P5 ====== -->
+    <section class="q-card question" data-qid="q5" data-answer="c"
+      data-explain="Darcy–Weisbach (D=0.1524 m, L=167.64 m, Q=0.07079 m³/s, f≈0.01536) ⇒ h_f≈12.97 m.">
+      <h3><span class="q-index">5.</span> Altura requerida por fricción en tubería 6″</h3>
+      <p class="q-statement">Agua 80 °C, D=6″, L=550 ft, Q=2.5 ft³/s. ¿Altura requerida (m)?</p>
+      <div class="options">
+        <label class="option"><input type="radio" name="q5" value="a"><span class="opt-letter"></span><span class="opt-text">8.2 m</span></label>
+        <label class="option"><input type="radio" name="q5" value="b"><span class="opt-letter"></span><span class="opt-text">10.5 m</span></label>
+        <label class="option"><input type="radio" name="q5" value="c"><span class="opt-letter"></span><span class="opt-text">12.97 m</span></label>
+        <label class="option"><input type="radio" name="q5" value="d"><span class="opt-letter"></span><span class="opt-text">17.4 m</span></label>
+      </div>
+      <div class="feedback"></div>
+    </section>
+
+    <div class="actions">
+      <button type="submit" class="btn primary" id="submit-once">Enviar</button>
+    </div>
+  </form>
+
+  <section id="resultado" class="q-card result" style="display:none;">
+    <h3>Resultado</h3>
+    <p id="score-text"></p>
+    <div id="score-bar"><div id="score-fill"></div></div>
+  </section>
+</main>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='scripts.js') }}"></script>
+</body>
