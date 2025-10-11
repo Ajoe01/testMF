@@ -51,6 +51,13 @@ def login():
 def dashboard():
     return render_template('dashboard.html', nombre=current_user.nombre)
 
+
+
+@app.route('/exercises')
+def problemas():
+    return render_template('exercises.html')
+
+
 @app.route('/logout')
 @login_required
 def logout():
